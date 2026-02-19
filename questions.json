@@ -1,0 +1,122 @@
+[
+{
+  "questionNo": "Q1",
+  "question": "Why did the teachers say banyan trees can live for hundreds of years?",
+  "options": ["They are watered every day by students.", "They grow new roots from their branches.", "They lose their leaves very slowly."],
+  "correct": 1
+},
+{
+  "questionNo": "Q2",
+  "question": "How did the banyan’s canopy affect the area beneath it?",
+  "options": ["It made the ground wet.", "It scared away animals.", "It lowered the temperature by providing shade."],
+  "correct": 2
+},
+{
+  "questionNo": "Q3",
+  "question": "What fact about trees did Maya realise at the end?",
+  "options": ["Trees clean the air by absorbing carbon dioxide.", "Trees can speak to children.", "Trees only grow in school playgrounds."],
+  "correct": 0
+},
+{
+  "questionNo": "Q4",
+  "question": "What made Maya think she heard the tree whisper her name?",
+  "options": ["The bell is ringing loudly", "The wind rustling through the leaves", "Her friends are calling her"],
+  "correct": 1
+},
+{
+  "questionNo": "Q5",
+  "question": "What does the line “She believed that the banyan had shared important truths about nature” mainly show?",
+  "options": ["Her personal feelings and beliefs", "A proven scientific fact", "A classroom rule"],
+  "correct": 0
+},
+{
+  "questionNo": "Q6",
+  "question": "The sentence “The Great Wall of China is over 20,000 kilometres long” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 1
+},
+{
+  "questionNo": "Q7",
+  "question": "The sentence “Plants make their own food using sunlight, water, and carbon dioxide” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 1
+},
+{
+  "questionNo": "Q8",
+  "question": "The sentence “Reading adventure stories is more exciting than watching movies” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 0
+},
+{
+  "questionNo": "Q9",
+  "question": "The sentence “Winter is the best season of the year” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 0
+},
+{
+  "questionNo": "Q10",
+  "question": "The sentence “The Earth takes about 365 days to orbit the Sun” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 1
+},
+{
+  "questionNo": "Q11",
+  "question": "The sentence “Dogs are friendlier than cats” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 0
+},
+{
+  "questionNo": "Q12",
+  "question": "The sentence “Water freezes at 0 degrees Celsius” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 1
+},
+{
+  "questionNo": "Q13",
+  "question": "The sentence “A leap year has 366 days” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 1
+},
+{
+  "questionNo": "Q14",
+  "question": "The sentence “Blue is the calmest colour” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 0
+},
+{
+  "questionNo": "Q15",
+  "question": "The sentence “Chocolate cake tastes better than vanilla cake” is a/an:",
+  "options": ["Opinion", "Fact"],
+  "correct": 0
+},
+{
+  "questionNo": "Q16",
+  "question": "Which statement is an opinion?",
+  "options": ["The Earth orbits the Sun.", "Maths is the most difficult subject.", "A year has twelve months."],
+  "correct": 1
+},
+{
+  "questionNo": "Q17",
+  "question": "Which statement is an opinion?",
+  "options": ["Water freezes at 0°C.", "Plants need sunlight to grow.", "Winter is the best season of the year."],
+  "correct": 2
+},
+{
+  "questionNo": "Q18",
+  "question": "Which statement about food is a fact?",
+  "options": ["Pizza is the tastiest meal.", "Fruits contain vitamins that help our bodies.", "Chocolate is the best dessert ever."],
+  "correct": 1
+},
+{
+  "questionNo": "Q19",
+  "question": "Which statement about school is a fact?",
+  "options": ["Maths is the hardest subject.", "Reading books is boring.", "Schools have classrooms for teaching students."],
+  "correct": 2
+},
+{
+  "questionNo": "Q20",
+  "question": "Which statement is an opinion?",
+  "options": ["A triangle has three sides.", "Reading is more fun than watching TV.", "The heart pumps blood."],
+  "correct": 1
+}
+]
